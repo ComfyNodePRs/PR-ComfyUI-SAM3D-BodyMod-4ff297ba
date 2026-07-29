@@ -12,3 +12,14 @@ dated 2026-07-27. The upstream work is licensed under Apache License 2.0.
 Modifications retarget the editor to SAM3D Body pose data, connect it to the
 SAM3DBodyMod_CameraDrive node, and remove coverage graphics that describe the
 CrossView-Warp training dataset rather than SAM3D Body.
+
+The base LTX 2.3 workflow under example_workflows was created by Mel Massadian
+(melMass):
+
+https://github.com/melMass
+
+Burgstall Labs added the SAM3D BodyMod shape-detection, shape-application, and
+camera-drive nodes to that workflow. The referenced LTX 2.3 SAM3D Body IC-LoRA
+was created by Kijai and is available at:
+
+https://huggingface.co/Kijai/LTX2-IC-LoRAs
