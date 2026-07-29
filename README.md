@@ -81,6 +81,16 @@ Motion frames ─ Native SAM3D Body Prediction ───────────
 
 Several reference views of the same character can be supplied as an image batch. Native estimates are combined with a per-coefficient median, while silhouette fitting shares one profile across up to four representative views.
 
+## Example workflow
+
+[LTX 2.3 SAM3D BodyMod camera workflow](example_workflows/ltx23_sam3d_bodymod_camera.json) is an advanced image-and-video example based on an original workflow by [Mel Massadian (`melMass`)](https://github.com/melMass). Burgstall Labs added the SAM3D BodyMod reference-image shape detection, animated-pose shape application, and keyframed camera-drive path.
+
+It uses Kijai’s [LTX 2.3 SAM3D Body IC-LoRA](https://huggingface.co/Kijai/LTX2-IC-LoRAs/blob/main/ltx23_sam3dbody_v42_restarts-step00004000.comfy.safetensors), available from the [Kijai/LTX2-IC-LoRAs](https://huggingface.co/Kijai/LTX2-IC-LoRAs) model repository.
+
+It detects motion from `driver_motion.mp4`, estimates the character shape from `character_reference.png`, applies that profile to every detected body frame, and drives the native SAM3D renderer through a five-keyframe camera path before using the result as LTX 2.3 video guidance.
+
+The workflow uses current native ComfyUI SAM3/SAM3D Body and LTX 2.3 nodes plus KJNodes. Select locally available files in its model, LoRA, VAE, text-encoder, image, and video loaders after opening it; filenames saved in the workflow are examples and model files are not included. See the [example workflow notes](example_workflows/README.md) for attribution and setup details.
+
 ## Limitations
 
 - MHR has fixed realistic-human topology and a learned identity basis. Cartoon fitting can approximate proportions but cannot reproduce arbitrary cartoon anatomy, clothing, four-fingered hands, or a custom character mesh.
