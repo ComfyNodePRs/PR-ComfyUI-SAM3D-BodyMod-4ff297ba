@@ -1,0 +1,9 @@
+[project]
+name = "comfyui-sam3d-bodymod"
+version = "0.2.0"
+description = "Fit, stylize, transfer, and camera-drive SAM3D Body MHR pose data in ComfyUI."
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.comfy]
+DisplayName = "ComfyUI-SAM3D-BodyMod"

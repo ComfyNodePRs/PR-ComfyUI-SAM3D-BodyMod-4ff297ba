@@ -1,0 +1,14 @@
+ComfyUI-SAM3D-BodyMod
+
+The interactive camera editor in web/sam3d_bodymod_orbit.js and its camera
+keyframe interpolation semantics are adapted from ComfyUI-CrossViewWarp by
+cseti007:
+
+https://github.com/cseti007/ComfyUI-CrossViewWarp
+
+Upstream reference: commit 7c758557c827dfc9a65bab0823b494344d653985,
+dated 2026-07-27. The upstream work is licensed under Apache License 2.0.
+
+Modifications retarget the editor to SAM3D Body pose data, connect it to the
+SAM3DBodyMod_CameraDrive node, and remove coverage graphics that describe the
+CrossView-Warp training dataset rather than SAM3D Body.
